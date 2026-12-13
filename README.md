@@ -4,8 +4,8 @@
 
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-research--complete-brightgreen.svg)]()
-[![Data](https://img.shields.io/badge/data-V--Dem%20%7C%20NELDA%20%7C%20DPI%20%7C%20CPJ-lightgrey.svg)]()
+![Status](https://img.shields.io/badge/status-research--complete-brightgreen.svg)
+![Data](https://img.shields.io/badge/data-V--Dem%20%7C%20NELDA%20%7C%20DPI%20%7C%20CPJ-lightgrey.svg)
 
 ---
 
@@ -71,7 +71,7 @@ DemocracyGuard/
 ## ⚙️ Setup
 
 ```bash
-git clone https://github.com/<your-username>/DemocracyGuard.git
+git clone https://github.com/Junaid-Ahmed-Rupok/DemocracyGuard.git
 cd DemocracyGuard
 pip install -r requirements.txt
 ```
